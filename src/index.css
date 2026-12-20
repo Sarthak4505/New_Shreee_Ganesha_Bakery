@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #fffdf9;
+    color: #26150e;
+    background-image: radial-gradient(rgba(201, 111, 28, 0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+.card-bakery {
+  @apply bg-white rounded-2xl border border-cream-300/80 shadow-warm-sm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-crust-500 hover:bg-crust-600 active:scale-[0.98] text-white font-semibold text-sm transition-all shadow-sm disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 active:scale-[0.98] text-espresso-800 border border-cream-300 font-semibold text-sm transition-all disabled:opacity-50;
+}
+
+.btn-success {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 active:scale-[0.98] text-white font-semibold text-sm transition-all shadow-sm disabled:opacity-50;
+}
+
+.input-bakery {
+  @apply w-full rounded-xl border border-cream-300 bg-cream-50 px-3.5 py-2.5 text-sm text-espresso-900 placeholder:text-espresso-700/40 focus:outline-none focus:ring-2 focus:ring-crust-400/50 focus:border-crust-500 transition;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e9d2b0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c96f1c;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #fff !important;
+  }
+}
